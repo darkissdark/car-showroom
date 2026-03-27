@@ -1,0 +1,61 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin: 0;
+}
+
+.rowCard {
+  gap: 8px;
+}
+
+.rowDetails {
+  gap: 10px;
+}
+
+.priceCard {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--color-heading);
+}
+
+.priceDetails {
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--color-heading);
+}
+
+@media (min-width: 768px) {
+  .priceDetails {
+    font-size: 26px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .priceDetails {
+    font-size: 28px;
+  }
+}
+
+.oldPriceCard {
+  text-decoration: line-through;
+  color: var(--color-text);
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.oldPriceDetails {
+  text-decoration: line-through;
+  opacity: 0.85;
+}
+
+.discountCard {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-danger);
+}
+
+.discountDetails {
+  font-weight: 600;
+  color: var(--color-danger);
+}

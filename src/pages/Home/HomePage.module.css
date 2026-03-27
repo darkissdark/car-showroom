@@ -1,0 +1,28 @@
+.title {
+  margin: 0 0 8px;
+  font-size: 26px;
+  color: var(--color-heading);
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 36px;
+  }
+}
+
+.subtitle,
+.message {
+  margin: 0 0 16px;
+  color: var(--color-text);
+}
+
+.error {
+  margin: 0 0 16px;
+  color: var(--color-danger);
+}

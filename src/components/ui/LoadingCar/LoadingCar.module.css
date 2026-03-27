@@ -1,0 +1,89 @@
+.wrap {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.scene {
+  position: relative;
+  width: 140px;
+  height: 62px;
+  overflow: hidden;
+}
+
+.car {
+  width: 86px;
+  height: auto;
+  transform-origin: center bottom;
+  animation: drive 1.4s ease-in-out infinite;
+}
+
+.road {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 2px;
+  background: repeating-linear-gradient(
+    to right,
+    color-mix(in srgb, var(--color-text) 35%, transparent) 0 18px,
+    transparent 18px 30px
+  );
+  animation: road 0.8s linear infinite;
+}
+
+.body {
+  fill: var(--color-accent);
+}
+
+.top {
+  fill: color-mix(in srgb, var(--color-accent) 85%, #fff);
+}
+
+.window {
+  fill: color-mix(in srgb, #fff 80%, var(--color-accent));
+}
+
+.tire {
+  fill: #1f2937;
+}
+
+.rim {
+  fill: #94a3b8;
+}
+
+.light {
+  fill: #f59e0b;
+}
+
+.label {
+  margin: 0;
+  color: var(--color-text);
+}
+
+@keyframes road {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -30px 0;
+  }
+}
+
+@keyframes drive {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(6px) translateY(-1px);
+  }
+  50% {
+    transform: translateX(12px) translateY(0);
+  }
+  75% {
+    transform: translateX(6px) translateY(1px);
+  }
+}

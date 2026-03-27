@@ -1,0 +1,21 @@
+.appWrapper {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.main {
+  padding-block: 20px;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding-block: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .main {
+    padding-block: 36px;
+  }
+}

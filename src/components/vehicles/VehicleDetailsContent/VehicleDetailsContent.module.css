@@ -1,0 +1,148 @@
+.article {
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.layout {
+  display: grid;
+  gap: 0;
+}
+
+@media (min-width: 768px) {
+  .article {
+    margin-bottom: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .article {
+    margin-bottom: 28px;
+  }
+}
+
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.figure {
+  margin: 0;
+  background: var(--color-muted);
+}
+
+.heroImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: min(420px, 50vh);
+  object-fit: cover;
+}
+
+.content {
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .content {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .content {
+    padding: 24px;
+  }
+}
+
+.brand {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  color: var(--color-heading);
+  word-break: break-word;
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 26px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 28px;
+  }
+}
+
+.rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 0;
+  font-size: 15px;
+}
+
+.ratingDot {
+  color: var(--color-text);
+  opacity: 0.75;
+}
+
+.ratingValue {
+  font-weight: 600;
+  color: var(--color-heading);
+  min-width: 2.8ch;
+}
+
+.description {
+  margin: 0;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.detailsList {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.detailsItem {
+  display: grid;
+  gap: 2px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-bg);
+}
+
+.dt {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--color-heading);
+}
+
+.dd {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text);
+  word-break: break-word;
+}

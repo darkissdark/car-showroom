@@ -1,0 +1,20 @@
+.header {
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  flex-wrap: wrap;
+  padding-block: 8px;
+}
+
+@media (min-width: 420px) {
+  .inner {
+    padding-block: 0;
+  }
+}
