@@ -4,9 +4,7 @@ Single-page React application: a virtual car showroom with a vehicle catalog fro
 
 ## Live demo
 
-After deployment, put your URL here, for example:
-
-- `https://<your-project>.vercel.app/`
+- [https://car-showroom-ebon.vercel.app/](https://car-showroom-ebon.vercel.app/)
 
 In the repository **About** section on GitHub, add this link and a short project description.
 
